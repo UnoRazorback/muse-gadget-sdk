@@ -556,6 +556,9 @@ for). Once the program itself exits, inherited pipes are drained for at most
 - [Raspberry Pi 2](docs/raspberry-pi-2-headless.md): running the gadget on a
   board with no Bluetooth, by pairing once on another machine and copying
   the pairing state.
+- [Alpine / postmarketOS on an Echo Dot 2nd gen](docs/alpine-postmarketos-echo-dot.md):
+  musl wake-word build, BlueZ and PipeWire settings, and audio latency
+  tuning for a small ARM board.
 
 ## Manage it
 
